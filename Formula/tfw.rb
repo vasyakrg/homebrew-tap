@@ -4,23 +4,23 @@ class Tfw < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.7.0/tfw_0.7.0_darwin_arm64.tar.gz"
-      sha256 "f441c9709a6a64d46603c59fb02900ca85c91190b7221b9c8778fa9d0aadc5aa"
+      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.8.0/tfw_0.8.0_darwin_arm64.tar.gz"
+      sha256 "c8e9d4c7e28161cec4fd53a47583b59a4bbf9c51c6c46c86fb4e9c0152cb788c"
     end
     on_intel do
-      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.7.0/tfw_0.7.0_darwin_amd64.tar.gz"
-      sha256 "427d202819f71b531a8640dceeb64ae82cdb5eb76ffb49b583646e4bde78b539"
+      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.8.0/tfw_0.8.0_darwin_amd64.tar.gz"
+      sha256 "ed965de6a27b01a74a1eb93e2e7fd3d672f41d6a65eb470d9f1bd6af38f8dffa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.7.0/tfw_0.7.0_linux_arm64.tar.gz"
-      sha256 "9e41bc033aeafba330b9694ecf7f1f3f26d0121070b8a20491e4dda056943961"
+      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.8.0/tfw_0.8.0_linux_arm64.tar.gz"
+      sha256 "85998f48cbcd990c107a2741f7c59517e83f43680b3d9cd6435bdd4c240bf322"
     end
     on_intel do
-      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.7.0/tfw_0.7.0_linux_amd64.tar.gz"
-      sha256 "3015ec34da31e6ff9509bd5dd825e918aa6decb78a488cfb2f9ba7c50ef24e13"
+      url "https://github.com/vasyakrg/traefik-forwarder/releases/download/v0.8.0/tfw_0.8.0_linux_amd64.tar.gz"
+      sha256 "c337019a9973f1fbfb06afa016ee1c6aeff233d0b5937a26487f75e00e34ffca"
     end
   end
 
