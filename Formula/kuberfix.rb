@@ -4,23 +4,23 @@ class Kuberfix < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.1.0/kuberfix_0.1.0_darwin_arm64.tar.gz"
-      sha256 "4921f9ae89f9220514b47ebc7145ab446c539b1e13735ebe740e1d5258e51ab5"
+      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.2.0/kuberfix_0.2.0_darwin_arm64.tar.gz"
+      sha256 "1826dccb2e57d3109b6ca3a808acbab86fda0eeb7336258af548ad4a54712936"
     end
     on_intel do
-      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.1.0/kuberfix_0.1.0_darwin_amd64.tar.gz"
-      sha256 "736b777f48b26c91efe24960d0c927112ced7233104fa7389f1a1c48ce160432"
+      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.2.0/kuberfix_0.2.0_darwin_amd64.tar.gz"
+      sha256 "e812284006324d927e8b308f2dbc64d9dd505e1750abde12eaa350b12975e284"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.1.0/kuberfix_0.1.0_linux_arm64.tar.gz"
-      sha256 "3df806000a48d2672cabe7a85abf752d7406d03f1a50fc5b52baa8dc268e9799"
+      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.2.0/kuberfix_0.2.0_linux_arm64.tar.gz"
+      sha256 "b809fac5359c2d78a037236b98ee5f7358f2461f06ab0a2a812938678db08ce6"
     end
     on_intel do
-      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.1.0/kuberfix_0.1.0_linux_amd64.tar.gz"
-      sha256 "a813b90bfe67b8ee9962e4aed84f77b21fb970842ca29a02f1c21378b67c7004"
+      url "https://github.com/vasyakrg/kuberfix/releases/download/v0.2.0/kuberfix_0.2.0_linux_amd64.tar.gz"
+      sha256 "9c5bbdf6af72082225f7cf6c7cf7375d294abbdbb839e47892054fab2389e546"
     end
   end
 
